@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Finalsite School Links</h1>
+    <p id="status">Scanning ticket…</p>
+  </header>
+
+  <section id="detected" hidden>
+    <h2 id="school-name"></h2>
+    <ul id="links" class="links"></ul>
+  </section>
+
+  <section id="others" hidden>
+    <h3>Other possible matches</h3>
+    <ul id="other-list" class="picks"></ul>
+  </section>
+
+  <section>
+    <input id="search" type="search" placeholder="Search any school…" autocomplete="off">
+    <ul id="results" class="picks"></ul>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

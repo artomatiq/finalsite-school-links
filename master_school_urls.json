@@ -1,0 +1,42 @@
+[
+  {
+    "school_name": "Example School District",
+    "p_home": "https://example.org/fs/admin/site/pages/1000",
+    "p-sip": "https://example.org/fs/admin/site/pages/1001",
+    "p-title1": "https://example.org/fs/admin/site/pages/1002",
+    "r-home": "https://example.org/fs/admin/resources/1000",
+    "g-home": "https://example.org/fs/admin/galleries/1000"
+  },
+  {
+    "school_name": "Maple Grove Elementary School",
+    "p_home": "https://example.org/fs/admin/site/pages/1100",
+    "p-sip": "https://example.org/fs/admin/site/pages/1101",
+    "p-title1": "https://example.org/fs/admin/site/pages/1102",
+    "r-home": "https://example.org/fs/admin/resources/1100",
+    "g-home": "https://example.org/fs/admin/galleries/1100"
+  },
+  {
+    "school_name": "Riverside Middle School",
+    "p_home": "https://example.org/fs/admin/site/pages/1200",
+    "p-sip": "https://example.org/fs/admin/site/pages/1201",
+    "p-title1": "https://example.org/fs/admin/site/pages/1202",
+    "r-home": "https://example.org/fs/admin/resources/1200",
+    "g-home": "https://example.org/fs/admin/galleries/1200"
+  },
+  {
+    "school_name": "Lakeview High School",
+    "p_home": "https://example.org/fs/admin/site/pages/1300",
+    "p-sip": "https://example.org/fs/admin/site/pages/1301",
+    "p-title1": "https://example.org/fs/admin/site/pages/1302",
+    "r-home": "https://example.org/fs/admin/resources/1300",
+    "g-home": "https://example.org/fs/admin/galleries/1300"
+  },
+  {
+    "school_name": "Oak Hill Academy",
+    "p_home": "https://example.org/fs/admin/site/pages/1400",
+    "p-sip": "https://example.org/fs/admin/site/pages/1401",
+    "p-title1": "https://example.org/fs/admin/site/pages/1402",
+    "r-home": "https://example.org/fs/admin/resources/1400",
+    "g-home": "https://example.org/fs/admin/galleries/1400"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Finalsite School Links",
+  "version": "1.0.0",
+  "description": "Detects the school on the open ServiceNow ticket and lists its Finalsite admin links.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_title": "Finalsite School Links",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+F" }
+    }
+  }
+}
